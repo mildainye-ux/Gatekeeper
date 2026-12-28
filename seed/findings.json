@@ -1,0 +1,272 @@
+[
+  {
+    "id": "seed-01",
+    "title": "IDOR invoice download exposes other user billing PDF",
+    "target": "example-shop.test",
+    "description": "Changing invoice id in download endpoint returns another user invoice PDF with personal data. Reproduced with two test accounts, curl request and response.",
+    "severity": "high",
+    "outcome": "duplicate",
+    "date": "2026-10"
+  },
+  {
+    "id": "seed-02",
+    "title": "Stored XSS in profile bio executes for visitors",
+    "target": "social.example.test",
+    "description": "Stored xss payload in bio runs in other user browser session. Poc with test account screenshot.",
+    "severity": "high",
+    "outcome": "paid",
+    "date": "2026-09"
+  },
+  {
+    "id": "seed-03",
+    "title": "Version banner exposed on nginx",
+    "target": "example.test",
+    "description": "Server header shows nginx version banner exposed. Claimed critical.",
+    "severity": "info",
+    "outcome": "informative",
+    "date": "2026-08"
+  },
+  {
+    "id": "seed-04",
+    "title": "Missing security header clickjacking",
+    "target": "example.test",
+    "description": "Missing header allows framing, clickjacking theoretical.",
+    "severity": "low",
+    "outcome": "informative",
+    "date": "2026-08"
+  },
+  {
+    "id": "seed-05",
+    "title": "SSRF via image import fetches internal metadata",
+    "target": "media.example.test",
+    "description": "SSRF in image URL import reaches internal service, reproduced poc curl.",
+    "severity": "high",
+    "outcome": "paid",
+    "date": "2026-07"
+  },
+  {
+    "id": "seed-06",
+    "title": "Publishable API key in frontend JS",
+    "target": "shop.example.test",
+    "description": "Publishable public key api key in client bundle.",
+    "severity": "info",
+    "outcome": "informative",
+    "date": "2026-07"
+  },
+  {
+    "id": "seed-07",
+    "title": "Password reset token reuse after use",
+    "target": "auth.example.test",
+    "description": "Reset token can be reused to take over account, reproduced with own account poc.",
+    "severity": "critical",
+    "outcome": "paid",
+    "date": "2026-06"
+  },
+  {
+    "id": "seed-08",
+    "title": "SQL injection in search parameter",
+    "target": "catalog.example.test",
+    "description": "Sql injection union select leaks private data, poc curl response.",
+    "severity": "critical",
+    "outcome": "paid",
+    "date": "2026-06"
+  },
+  {
+    "id": "seed-09",
+    "title": "Directory listing on uploads",
+    "target": "files.example.test",
+    "description": "Directory listing exposes file names recon only.",
+    "severity": "low",
+    "outcome": "informative",
+    "date": "2026-05"
+  },
+  {
+    "id": "seed-10",
+    "title": "Race condition double refund",
+    "target": "pay.example.test",
+    "description": "Parallel refund requests credit payment twice, reproduced poc.",
+    "severity": "high",
+    "outcome": "duplicate",
+    "date": "2026-05"
+  },
+  {
+    "id": "seed-11",
+    "title": "tenant export IDOR on example target",
+    "target": "example.test",
+    "description": "Synthetic past finding about tenant export IDOR. Reproduced with test account poc where applicable, impact described.",
+    "severity": "medium",
+    "outcome": "paid",
+    "date": "2026-01"
+  },
+  {
+    "id": "seed-12",
+    "title": "webhook signature bypass on example target",
+    "target": "example.test",
+    "description": "Synthetic past finding about webhook signature bypass. Reproduced with test account poc where applicable, impact described.",
+    "severity": "medium",
+    "outcome": "duplicate",
+    "date": "2026-02"
+  },
+  {
+    "id": "seed-13",
+    "title": "JWT alg confusion on example target",
+    "target": "example.test",
+    "description": "Synthetic past finding about JWT alg confusion. Reproduced with test account poc where applicable, impact described.",
+    "severity": "medium",
+    "outcome": "informative",
+    "date": "2026-03"
+  },
+  {
+    "id": "seed-14",
+    "title": "GraphQL field authorization on example target",
+    "target": "example.test",
+    "description": "Synthetic past finding about GraphQL field authorization. Reproduced with test account poc where applicable, impact described.",
+    "severity": "medium",
+    "outcome": "paid",
+    "date": "2026-04"
+  },
+  {
+    "id": "seed-15",
+    "title": "CSV formula injection on example target",
+    "target": "example.test",
+    "description": "Synthetic past finding about CSV formula injection. Reproduced with test account poc where applicable, impact described.",
+    "severity": "medium",
+    "outcome": "duplicate",
+    "date": "2026-05"
+  },
+  {
+    "id": "seed-16",
+    "title": "open redirect login on example target",
+    "target": "example.test",
+    "description": "Synthetic past finding about open redirect login. Reproduced with test account poc where applicable, impact described.",
+    "severity": "medium",
+    "outcome": "informative",
+    "date": "2026-06"
+  },
+  {
+    "id": "seed-17",
+    "title": "cache poisoning header on example target",
+    "target": "example.test",
+    "description": "Synthetic past finding about cache poisoning header. Reproduced with test account poc where applicable, impact described.",
+    "severity": "medium",
+    "outcome": "paid",
+    "date": "2026-07"
+  },
+  {
+    "id": "seed-18",
+    "title": "subdomain takeover dangling CNAME on example target",
+    "target": "example.test",
+    "description": "Synthetic past finding about subdomain takeover dangling CNAME. Reproduced with test account poc where applicable, impact described.",
+    "severity": "medium",
+    "outcome": "duplicate",
+    "date": "2026-08"
+  },
+  {
+    "id": "seed-19",
+    "title": "S3 bucket public listing on example target",
+    "target": "example.test",
+    "description": "Synthetic past finding about S3 bucket public listing. Reproduced with test account poc where applicable, impact described.",
+    "severity": "medium",
+    "outcome": "informative",
+    "date": "2026-09"
+  },
+  {
+    "id": "seed-20",
+    "title": "OAuth redirect uri wildcard on example target",
+    "target": "example.test",
+    "description": "Synthetic past finding about OAuth redirect uri wildcard. Reproduced with test account poc where applicable, impact described.",
+    "severity": "medium",
+    "outcome": "paid",
+    "date": "2026-10"
+  },
+  {
+    "id": "seed-21",
+    "title": "session fixation on example target",
+    "target": "example.test",
+    "description": "Synthetic past finding about session fixation. Reproduced with test account poc where applicable, impact described.",
+    "severity": "medium",
+    "outcome": "duplicate",
+    "date": "2026-11"
+  },
+  {
+    "id": "seed-22",
+    "title": "mass assignment role admin on example target",
+    "target": "example.test",
+    "description": "Synthetic past finding about mass assignment role admin. Reproduced with test account poc where applicable, impact described.",
+    "severity": "medium",
+    "outcome": "informative",
+    "date": "2026-01"
+  },
+  {
+    "id": "seed-23",
+    "title": "XXE invoice upload on example target",
+    "target": "example.test",
+    "description": "Synthetic past finding about XXE invoice upload. Reproduced with test account poc where applicable, impact described.",
+    "severity": "medium",
+    "outcome": "paid",
+    "date": "2026-02"
+  },
+  {
+    "id": "seed-24",
+    "title": "path traversal file read on example target",
+    "target": "example.test",
+    "description": "Synthetic past finding about path traversal file read. Reproduced with test account poc where applicable, impact described.",
+    "severity": "medium",
+    "outcome": "duplicate",
+    "date": "2026-03"
+  },
+  {
+    "id": "seed-25",
+    "title": "CORS wildcard credentials on example target",
+    "target": "example.test",
+    "description": "Synthetic past finding about CORS wildcard credentials. Reproduced with test account poc where applicable, impact described.",
+    "severity": "medium",
+    "outcome": "informative",
+    "date": "2026-04"
+  },
+  {
+    "id": "seed-26",
+    "title": "rate limit OTP brute force on example target",
+    "target": "example.test",
+    "description": "Synthetic past finding about rate limit OTP brute force. Reproduced with test account poc where applicable, impact described.",
+    "severity": "medium",
+    "outcome": "paid",
+    "date": "2026-05"
+  },
+  {
+    "id": "seed-27",
+    "title": "email verification bypass on example target",
+    "target": "example.test",
+    "description": "Synthetic past finding about email verification bypass. Reproduced with test account poc where applicable, impact described.",
+    "severity": "medium",
+    "outcome": "duplicate",
+    "date": "2026-06"
+  },
+  {
+    "id": "seed-28",
+    "title": "coupon reuse race on example target",
+    "target": "example.test",
+    "description": "Synthetic past finding about coupon reuse race. Reproduced with test account poc where applicable, impact described.",
+    "severity": "medium",
+    "outcome": "informative",
+    "date": "2026-07"
+  },
+  {
+    "id": "seed-29",
+    "title": "invite link enumeration on example target",
+    "target": "example.test",
+    "description": "Synthetic past finding about invite link enumeration. Reproduced with test account poc where applicable, impact described.",
+    "severity": "medium",
+    "outcome": "paid",
+    "date": "2026-08"
+  },
+  {
+    "id": "seed-30",
+    "title": "avatar SVG stored xss on example target",
+    "target": "example.test",
+    "description": "Synthetic past finding about avatar SVG stored xss. Reproduced with test account poc where applicable, impact described.",
+    "severity": "medium",
+    "outcome": "duplicate",
+    "date": "2026-09"
+  }
+]

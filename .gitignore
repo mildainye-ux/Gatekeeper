@@ -1,0 +1,5 @@
+__pycache__/
+*.db
+archive_local/
+.env
+*.key
