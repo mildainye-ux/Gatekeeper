@@ -66,7 +66,14 @@ class GatewayClient:
         except urllib.error.HTTPError as e:
             raise RuntimeError(f"{self.provider} gateway {e.code}: {e.read().decode('utf-8','replace')[:300]}") from e
 
+def _public(info: dict) -> dict:
+    # Never publish the gateway base URL: its path is an internal routing
+    # token. The proof only needs match state + whether a gateway exists.
+    return {"provider": info["provider"], "match": info["match"],
+            "gateway_configured": bool(info.get("gateway_base_url")),
+            "source": info["source"]}
+
 def status() -> dict:
     return {"mock": mock_mode(),
-            "box": discover("box"), "pinecone": discover("pinecone"),
+            "box": _public(discover("box")), "pinecone": _public(discover("pinecone")),
             "authorization_header_sent": False, "provider_keys_on_machine": False}

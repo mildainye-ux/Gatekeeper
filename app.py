@@ -42,7 +42,7 @@ button{background:#c62828;color:#fff;border:0;padding:.7rem 1.4rem;border-radius
 .SUBMIT{color:#69f0ae}.HOLD{color:#ffd54f}.DROP{color:#ff8a80}pre{white-space:pre-wrap;background:#08130c;padding:1rem;border-radius:8px}
 a{color:#a5d6a7}</style></head><body>
 <h1>🎄 Gatekeeper</h1><p>The bug-bounty triage agent that handles secrets and <b>holds none</b> —
-Pinecone + Box are reached only through Sprites connectors. <a href=/connected>Zero-key proof</a> · <a href=/history>History</a></p>
+Pinecone is reached only through a Sprites connector; Box filing is local-mock until Box connects. <a href=/connected>Zero-key proof</a> · <a href=/history>History</a></p>
 <div class=card><form method=post action=/check>
 <input name=title placeholder="Finding title" required>
 <input name=target placeholder="Target (in scope)">
